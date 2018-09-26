@@ -52,7 +52,7 @@ Sprint 3 Retrospective
 
 ## Testing by other teams
 
-[Link to Issues section](https://github.com/paceuniversity/CS3892018team1/issues)
+[Link to Issues section](https://github.com/paceuniversity/CS3892018team2/issues)
 
 ## Process Reflection
 
