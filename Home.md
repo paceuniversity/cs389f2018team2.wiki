@@ -1,8 +1,10 @@
+## Name
 Athlete Jail
 
+## Pic
 https://github.com/paceuniversity/cs389f2018team2/blob/master/AthleteJail.png?raw=true
 
-Team 2
+## Team 2
 
 List of team members, emails and pictures
 
@@ -13,9 +15,9 @@ Anthony Kapiti
 
 We will lock phone and track locations.
 
-Proposed
+## Proposed
 
-Calendar
+## Calendar
 
 [The calendar for the project is here.]()
 
