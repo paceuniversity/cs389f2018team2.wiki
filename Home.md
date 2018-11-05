@@ -1,16 +1,21 @@
-## App name
+Athlete Jail
 
-logo
+https://github.com/paceuniversity/cs389f2018team2/blob/master/AthleteJail.png?raw=true
 
-## Team 
+Team 2
 
 List of team members, emails and pictures
 
-## Short description of the app
+Brian O'Leary bo80999p@pace.edu
+Eric Huang
+Ben Longobardi
+Anthony Kapiti
 
-## Idea Proposal
+We will lock phone and track locations.
 
-## Calendar
+Proposed
+
+Calendar
 
 [The calendar for the project is here.]()
 
