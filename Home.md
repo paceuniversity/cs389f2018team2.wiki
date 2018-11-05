@@ -1,7 +1,7 @@
 ## Name
 Athlete Jail
 
-## Pic
+## Logo
 https://github.com/paceuniversity/cs389f2018team2/blob/master/AthleteJail.png?raw=true
 
 ## Team 2
