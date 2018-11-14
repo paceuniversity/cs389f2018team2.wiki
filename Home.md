@@ -11,10 +11,10 @@ https://github.com/paceuniversity/cs389f2018team2/blob/master/AthleteJail.png?ra
 
 List of team members, emails and pictures
 
-Brian O'Leary bo80999p@pace.edu
-Eric Huang
-Ben Longobardi
-Anthony Kapiti
+* Brian O'Leary bo80999p@pace.edu
+* Eric Huang
+* Ben Longobardi bl24676p@pace.edu
+* Anthony Kapiti
 
 We will lock phone and track locations.
 
