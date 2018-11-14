@@ -15,7 +15,7 @@ List of team members, emails and pictures
 We will lock phone and track locations.
 
 ## Proposed
-
+Our objective is to write an application that tracks athlete's location when they have tutoring hours in the tutoring center. The tutoring center has a problem where athletes who are supposed to be studying will leave and get food or hang out with their friends. This app will send a notification to their coach to let them know if they ditch their study hall or tutoring appointment.
 ## Calendar
 
 [The calendar for the project is here.]()
